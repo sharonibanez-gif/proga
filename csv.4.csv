@@ -1,0 +1,6 @@
+ID_Empleado,Nombre,Puesto,Salario,Email
+1,"Sharon Ibañez","Analista de Sistemas",8500.00,sharon.ibanez@empresa.com
+2,"Carlos Pérez","Desarrollador Python",7200.00,carlos.perez@empresa.com
+3,"Ana Martínez","Administradora de BD",9000.00,ana.mtz@empresa.com
+4,"Luis Gerardo","Soporte Técnico",4500.00,luis.gerardo@empresa.com
+5,"Elena Gómez","Diseñadora UI/UX",6800.00,elena.gomez@empresa.com
